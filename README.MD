@@ -1,3 +1,2 @@
-RCB
-CSK
-KKR
+kuchupuchuuuuu
+sululuuuuuuuu
